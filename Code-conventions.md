@@ -12,7 +12,7 @@ All the standard variables (e.g., `CFLAGS`, `CXXFLAGS`, etc.) and the following:
 * `PROJ_ROOT`: project root directory
 * `BUILD_ROOT`: root directory for all builds
 * `BUILD_PATH`: build directory for the current application
-*
+* `BIN_PATH`: directory for various installations (e.g., compilers, case studies, etc.)
 
 ### Configuration
 
