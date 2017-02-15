@@ -1,5 +1,8 @@
 # Fex documentation
 
+A detailed overview of the framework in our paper: [Fex: A Software Systems Evaluator]().
+If you are looking for specific information, try one of the following:
+
 ## First steps
 
 * [[ Installation ]]
@@ -13,4 +16,3 @@
 * [[ Code conventions ]]
 
 
-In addition, you can find a detailed overview of the framework in our paper: [Fex: A Software Systems Evaluator]().
