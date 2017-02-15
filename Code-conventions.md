@@ -4,7 +4,7 @@
 
 All the standard variables (e.g., `CFLAGS`, `CXXFLAGS`, etc.) and the following:
 
-* `CCFLAGS`: flags used in both CC and CXX (can be expanded back into `CFLAGS` and `CCFLAGS` with `$(expand-ccflags)`)
+* `CCFLAGS`: flags used in both CC and CXX (can be expanded back into `CFLAGS` and `CCFLAGS` with `$(eval $(call expand-ccflags))`)
 *  
 
 ### Directories
