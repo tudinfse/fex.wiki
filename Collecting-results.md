@@ -1,10 +1,10 @@
 Collection stage: retrieve experimental results from raw logs.
 
-### Directories and files
+Rules for parsing are defined in `config.py` via `parse_data` dictionary. 
+It has the following format:
 
-* `config.py`: custom collection rules go here
-* `core/collect.py`: defines `collect` function which takes user-defined rules as an argument (`parsed_data` from `config.py`) and uses them to parse logs, line by line. Also, contains a small set of convenient parsing functions, e.g., `get_float_from_string`. 
 
-### Rules
+
+On the core level, collection is performed in `collect` function (`core/collect.py`) which takes user-defined rules as an argument (`parsed_data` from `config.py`) and uses them to parse logs, line by line. It also, contains a small set of convenience functions, e.g., `get_float_from_string`. 
 
 
