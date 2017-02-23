@@ -11,6 +11,7 @@ If you are looking for specific information, try one of the following:
 
 ## Writing your own experiment
 
+* [[ Custom dependencies ]]
 * [[ Adding a build type ]]
 * [[ Changing the run procedure ]]
 * [[ Collecting results ]]
