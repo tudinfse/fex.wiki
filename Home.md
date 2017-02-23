@@ -10,10 +10,16 @@ If you are looking for specific information, try one of the following:
 * [[ Quick start ]]
 * [[ Writing your first experiment ]]
 
+## Experiment stages
+
+* [[ Build ]]
+* [[ Run ]]
+* [[ Collect ]]
+* [[ Process ]]
+* [[ Plot ]]
+
 ## Development
 
-* [[ Framework structure ]]
-* [[ ... ]]
 * [[ Code conventions ]]
 
 
