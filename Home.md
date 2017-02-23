@@ -9,6 +9,7 @@ If you are looking for specific information, try one of the following:
 * [[ Installation ]]
 * [[ Quick start ]]
 * [[ Writing your first experiment ]]
+* [[ CLI ]]
 
 ## Experiment stages
 
