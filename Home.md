@@ -2,7 +2,7 @@
 
 You can find a detailed overview of the framework in our paper: [Fex: A Software Systems Evaluator]().
 
-WARNING: the documentation is under construction. If you're interested in missing details, write me to oleksii.oleksenko at tu-dresden.de
+_**WARNING**: the documentation is under construction. If you're interested in missing details, write me to oleksii.oleksenko at tu-dresden.de_
 
 If you are looking for specific information, try one of the following:
 
