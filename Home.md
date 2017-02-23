@@ -9,18 +9,22 @@ If you are looking for specific information, try one of the following:
 * [[ Installation ]]
 * [[ Quick start ]]
 * [[ Writing your first experiment ]]
+
+## Writing your own experiments
+
+* [[ Adding a build type ]]
+* [[ Changing the run procedure ]]
+* [[ Collecting results ]]
+* [[ Processing results ]]
+* [[ Building plots ]]
+
+## Other details
+
 * [[ CLI ]]
 
-## Experiment stages
-
-* [[ Build ]]
-* [[ Run ]]
-* [[ Collect ]]
-* [[ Process ]]
-* [[ Plot ]]
 
 ## Development
 
 * [[ Code conventions ]]
-
+* [[ Testing ]]
 
