@@ -31,6 +31,8 @@ Build constants (and all other parameters) are defined in Makefile `makefiles/Ma
 ./fex.py plot -n foo_bar -t perf
 ```
 
+---
+
 To see the complete list of available features, run:
 
 ```sh
