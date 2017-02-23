@@ -8,9 +8,9 @@ If you are looking for specific information, try one of the following:
 
 * [[ Installation ]]
 * [[ Quick start ]]
-* [[ Writing your first experiment ]]
+* [[ Writing a simple experiment ]]
 
-## Writing your own experiments
+## Writing your own experiments (detailed)
 
 * [[ Adding a build type ]]
 * [[ Changing the run procedure ]]
