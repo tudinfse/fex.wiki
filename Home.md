@@ -1,4 +1,4 @@
-You can find a detailed overview of the framework in our paper: [Fex: A Software Systems Evaluator]() **_(not yet published)_**.
+You can find a detailed overview of the framework in our paper: [Fex: A Software Systems Evaluator](http://se.inf.tu-dresden.de/pubs/papers/fex2017.pdf).
 
 
 If you are looking for specific information, try one of the following:
